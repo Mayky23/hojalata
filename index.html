@@ -1,14 +1,56 @@
 <!DOCTYPE html>
-<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Hojalata, un juego de Mayky Games</title><meta name="description" content="Planta, riega y cosecha con robots hechos de chatarra. Juego gratis para Android."><link rel="icon" href="icono.png">
-<style>@font-face{font-family:Rotulo;src:url(rotulo.woff2) format("woff2");font-display:swap}
-*{box-sizing:border-box}body{margin:0;background:#FFF6DC;color:#3A2A1E;font:18px/1.6 system-ui,sans-serif}a{color:#1B6A66}a:focus-visible{outline:3px solid #C8472B;outline-offset:3px}
-main{max-width:920px;margin:0 auto;padding:0 20px 56px}.cab{display:block;width:100%;height:auto;border-radius:0 0 26px 26px}h1,h2{font-family:Rotulo,sans-serif;font-weight:400;line-height:1.1}h1{font-size:clamp(34px,7vw,54px);margin:34px 0 10px;color:#A8431F}h2{font-size:27px;margin:42px 0 8px}p{margin:0 0 14px;max-width:62ch}.nota{display:inline-block;margin:8px 0 0;padding:9px 16px;border-radius:12px;background:#1B6A66;color:#FFF6DC;font-weight:600}.fotos{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin:34px 0 0}.fotos img{display:block;width:100%;height:auto;border-radius:16px}footer{margin-top:48px;padding-top:20px;border-top:3px solid #E3C98C;font-size:17px}footer a{margin-right:18px;display:inline-block;padding:6px 0}@media(max-width:620px){.fotos{grid-template-columns:repeat(2,1fr)}}</style></head>
-<body><main><img class="cab" src="cabecera.jpg" width="1024" height="500" alt="Hojalata: los robots de chatarra y la furgoneta en el huerto">
-<h1>Un huerto con robots de chatarra</h1>
-<p>El mundo se quedó sin luz y tú tienes una furgoneta, un puñado de semillas y unos robots hechos con lo que había por ahí. Dibuja por dónde va cada uno, planta, riega, cosecha y devuelve la luz al valle.</p>
-<p>Son 30 mapas de historia, un reto distinto cada día y una carretera de 1000 niveles. Es gratis, se juega sin conexión y los anuncios solo salen si los pides.</p>
-<span class="nota">Muy pronto en Google Play, para Android</span>
-<div class="fotos"><img src="captura-1.jpg" width="540" height="960" alt="Dibujando la ruta de un robot"><img src="captura-2.jpg" width="540" height="960" alt="El huerto en marcha"><img src="captura-3.jpg" width="540" height="960" alt="Los robots"><img src="captura-7.jpg" width="540" height="960" alt="La Carretera sin fin"></div>
-<div lang="en"><h2>A farm run by scrap-metal robots</h2><p>The lights went out, and all you have is a van, a handful of seeds and some robots built from whatever was lying around. Draw each robot's path, plant, water, harvest and bring the power back to the valley.</p><p>Free, playable offline, and ads only show up when you ask for one. Coming soon to Google Play, for Android.</p></div>
-<h2>¿Algo no funciona?</h2><p>Escríbenos a <a href="mailto:maykygames.hojalata@gmail.com">maykygames.hojalata@gmail.com</a> y dinos qué móvil tienes y en qué mapa estabas.</p>
-<footer><a href="privacidad.html">Privacidad / Privacy</a><a href="terminos.html">Términos / Terms</a><p>Mayky Games, 2026</p></footer></main></body></html>
+<html lang="es" data-raiz="">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Hojalata, un juego de Mayky Games</title>
+<meta name="description" content="Planta, riega y cosecha con robots hechos de chatarra. Un juego gratis para Android.">
+<meta name="theme-color" content="#2F8F93">
+<link rel="canonical" href="https://mayky23.github.io/hojalata/">
+<link rel="alternate" hreflang="es" href="https://mayky23.github.io/hojalata/">
+<link rel="alternate" hreflang="en" href="https://mayky23.github.io/hojalata/en/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Hojalata, un juego de Mayky Games">
+<meta property="og:description" content="Planta, riega y cosecha con robots hechos de chatarra. Un juego gratis para Android.">
+<meta property="og:image" content="https://mayky23.github.io/hojalata/cabecera.jpg">
+<meta property="og:locale" content="es_ES">
+<link rel="icon" href="icono.png">
+<link rel="preload" href="letra/texto-500.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="web.css?v=e7a5a595">
+<script src="web.js?v=137d7e5f" defer></script>
+</head>
+<body>
+<div class="barra"><div class="an"><a class="casa" href="./">Mayky Games</a><nav class="idiomas" aria-label="Idioma"><span lang="es" aria-current="true">Español</span><a lang="en" hreflang="en" href="en/">English</a></nav></div></div>
+<main>
+<header class="hero">
+<div class="escena"><i class="rayos"></i><i class="sol"></i><div class="cuadro"><i class="fondo"></i><i class="centro"></i><canvas class="cuadrilla" aria-hidden="true"></canvas></div><h1><img src="img/rotulo.webp" width="760" height="596" alt="Hojalata"></h1></div>
+<div class="lema"><p>Planta, riega y cosecha con robots hechos de chatarra.</p><a class="btn" href="#prueba">Dibuja una ruta</a><small>Muy pronto en Google Play, gratis para Android</small></div>
+</header>
+<section class="prueba" id="prueba"><div class="an">
+<div class="cartel"><div class="pide"><h2>Dibuja por dónde va cada uno</h2><p>Arrastra por la tierra y suelta. Tosti siembra por ese camino y Moka pasa detrás a recoger.</p></div><div class="anda"><button class="btn" type="button" id="solos">Que lo dibujen ellos</button><p id="cuenta">Rábanos en la furgoneta: <b>0</b></p><p id="dice" aria-live="polite" data-m="{&quot;dibuja&quot;: &quot;Dibuja un camino por la tierra.&quot;, &quot;sigue&quot;: &quot;Sigue y suelta cuando lo tengas.&quot;, &quot;mira&quot;: &quot;Mira esta ruta.&quot;, &quot;siembra&quot;: &quot;Tosti va sembrando.&quot;, &quot;cosecha&quot;: &quot;Ya están maduros: Moka recoge.&quot;, &quot;fin&quot;: &quot;# rábanos a la furgoneta. ¿Otro camino?&quot;}">Dibuja un camino por la tierra.</p></div></div>
+<div class="huerto"><canvas role="img" aria-label="Huerto de cinco por cinco casillas para dibujar una ruta"></canvas></div>
+</div></section>
+<section class="apagon"><div class="an"><h2>A las diez en punto se fue la luz</h2><div><p>Y no volvió. Once años después, una furgoneta se queda sin batería en mitad de la nada y a una cafetera le entran ganas de trabajar. Planta, vende, mejora a la cuadrilla y devuelve la luz al valle.</p><p>Son 30 mapas de historia, un reto distinto cada día y una carretera de 1000 niveles. Se juega sin conexión, y los anuncios solo salen si los pides tú.</p></div></div></section>
+<section class="equipo"><div class="an"><h2>Diez robots, un oficio cada uno</h2><p>Tócalos, que les gusta.</p><ul>
+<li><button class="robot" type="button" data-r="tosti" aria-label="Tosti, saluda"><canvas aria-hidden="true"></canvas></button><h3>Tosti</h3><p><b>Tostadora.</b> Siembra. Acaba lanzando semillas con catapulta.</p></li>
+<li><button class="robot" type="button" data-r="moka" aria-label="Moka, saluda"><canvas aria-hidden="true"></canvas></button><h3>Moka</h3><p><b>Cafetera.</b> Recoge lo maduro. De mayor, locomotora.</p></li>
+<li><button class="robot" type="button" data-r="tete" aria-label="Goteras, saluda"><canvas aria-hidden="true"></canvas></button><h3>Goteras</h3><p><b>Tetera.</b> Riega. Termina siendo una nube de lluvia.</p></li>
+<li><button class="robot" type="button" data-r="bombo" aria-label="Bombi, saluda"><canvas aria-hidden="true"></canvas></button><h3>Bombi</h3><p><b>Bombona.</b> Abona. Sueña con ser dragón, y lo consigue.</p></li>
+<li><button class="robot" type="button" data-r="zumbon" aria-label="Aspavientos, saluda"><canvas aria-hidden="true"></canvas></button><h3>Aspavientos</h3><p><b>Dron.</b> Echa a los escarabajos.</p></li>
+<li><button class="robot" type="button" data-r="casete" aria-label="Casete, saluda"><canvas aria-hidden="true"></canvas></button><h3>Casete</h3><p><b>Radiocasete.</b> Pone música, y todos van más rápido.</p></li>
+<li><button class="robot" type="button" data-r="zas" aria-label="Zas, saluda"><canvas aria-hidden="true"></canvas></button><h3>Zas</h3><p><b>Batidora.</b> Ara la tierra dura. ¿Ya? ¿Ya?</p></li>
+<li><button class="robot" type="button" data-r="trompa" aria-label="Trompa, saluda"><canvas aria-hidden="true"></canvas></button><h3>Trompa</h3><p><b>Aspiradora.</b> Se traga las malas hierbas.</p></li>
+<li><button class="robot" type="button" data-r="paja" aria-label="Bob, saluda"><canvas aria-hidden="true"></canvas></button><h3>Bob</h3><p><b>Cíborg de paja.</b> Espanta a los cuervos.</p></li>
+<li><button class="robot" type="button" data-r="nevi" aria-label="Nevi, saluda"><canvas aria-hidden="true"></canvas></button><h3>Nevi</h3><p><b>Nevera.</b> Guarda la cosecha y ahorra viajes.</p></li>
+</ul></div></section>
+<section class="fotos"><div class="an"><h2>De una gasolinera a una central eléctrica</h2><ul>
+<li><img src="captura-1.jpg" width="540" height="960" loading="lazy" alt="Dibujando la ruta de un robot"></li>
+<li><img src="captura-2.jpg" width="540" height="960" loading="lazy" alt="El huerto en marcha"></li>
+<li><img src="captura-3.jpg" width="540" height="960" loading="lazy" alt="Los diez robots y sus tres formas"></li>
+<li><img src="captura-7.jpg" width="540" height="960" loading="lazy" alt="La Carretera sin fin"></li>
+</ul></div></section>
+<section class="ruta"><div class="an"><h2>¿Algo no funciona?</h2><p>Escribe a <a href="mailto:maykygames.hojalata@gmail.com">maykygames.hojalata@gmail.com</a> y di qué móvil tienes y en qué mapa estabas.</p></div><div class="via"><canvas class="fila" aria-hidden="true"></canvas></div></section>
+</main>
+<footer class="pie"><div class="an"><a href="privacidad.html">Privacidad</a><a href="terminos.html">Términos de uso</a><p>Mayky Games, 2026</p></div></footer>
+</body>
+</html>

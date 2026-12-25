@@ -16,6 +16,8 @@
 
 <p align="center">
   <a href="https://mayky23.github.io/hojalata/"><b>Ver la web del juego</b></a>
+  &nbsp;|&nbsp;
+  <a href="README.en.md">Read this in English</a>
 </p>
 
 ---
@@ -30,7 +32,7 @@ Once años después, una furgoneta se queda sin batería en mitad de la nada, y 
 
 **1. Pinta el campo.** Decide qué va en cada casilla.
 
-**2. Dibuja la ruta.** Con el dedo, sin programar nada. Una buena ruta acaba en la mitad de tiempo que una hecha sin pensar.
+**2. Dibuja la ruta.** Casilla a casilla, por donde quieras. Una buena ruta acaba en la mitad de tiempo que una hecha sin pensar.
 
 **3. Suelta a la cuadrilla.** Siembran, riegan, recogen y vuelven a la furgoneta ellos solos.
 
@@ -76,32 +78,16 @@ Diez robots, un oficio cada uno y tres formas por robot.
 
 Solo la página web del juego. El código de Hojalata no está aquí.
 
+En la web se puede dibujar una ruta y ver a Tosti sembrar y a Moka recoger.
+
 | Archivo | Para qué sirve |
 |---|---|
 | [`index.html`](https://mayky23.github.io/hojalata/) | La presentación del juego |
 | [`privacidad.html`](https://mayky23.github.io/hojalata/privacidad.html) | La política de privacidad |
 | [`terminos.html`](https://mayky23.github.io/hojalata/terminos.html) | Los términos de uso |
+| [`en/`](https://mayky23.github.io/hojalata/en/) | Las mismas tres páginas, en inglés |
+| `web.css`, `web.js`, `img/` y `letra/` | El aspecto, el movimiento, los dibujos y las letras |
 | `readme/` | Los dibujos de esta portada |
-
-<details>
-<summary><b>In English</b></summary>
-
-<br>
-
-**Draw a path with your finger and watch your scrap-metal robots farm on their own.**
-
-The lights went out at ten o'clock sharp and never came back. Eleven years later, a van runs out of battery in the middle of nowhere, and a coffee maker feels like getting to work.
-
-- Ten robots, one job each, three forms per robot.
-- 30 story maps across ten places, then an Endless Road with a thousand more levels.
-- Free and playable offline. Ads only show up when you ask for one.
-- Coming soon to Android, in English and Spanish.
-
-This repository holds only the game's website. The game's source code is not here.
-
-[Visit the website](https://mayky23.github.io/hojalata/) | [Privacy policy](https://mayky23.github.io/hojalata/privacidad.html) | [Terms of use](https://mayky23.github.io/hojalata/terminos.html)
-
-</details>
 
 ## Contacto
 
@@ -111,5 +97,5 @@ This repository holds only the game's website. The game's source code is not her
 
 <p align="center">
   <sub>© 2026 Mayky Games. Todos los derechos reservados: los dibujos, los textos y el nombre no se pueden reutilizar sin permiso.<br>
-  La letra de los títulos es Saira Stencil One, con <a href="LICENCIA-OFL.txt">licencia OFL</a>.</sub>
+  Las letras son Saira Stencil One y Saira Semi Condensed, con <a href="LICENCIA-OFL.txt">licencia OFL</a>.</sub>
 </p>
