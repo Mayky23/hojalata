@@ -99,3 +99,9 @@ En la web se puede dibujar una ruta y ver a Tosti sembrar y a Moka recoger.
   <sub>© 2026 Mayky Games. Todos los derechos reservados: los dibujos, los textos y el nombre no se pueden reutilizar sin permiso.<br>
   Las letras son Saira Stencil One y Saira Semi Condensed, con <a href="LICENCIA-OFL.txt">licencia OFL</a>.</sub>
 </p>
+
+---
+
+## Licencia
+
+El **código** de este repositorio se distribuye bajo licencia [MIT](LICENSE). La **fuente tipográfica** incluida conserva su licencia original [SIL Open Font License (OFL)](LICENCIA-OFL.txt). © 2026 Miguel Ángel Roldán de Haro ([Mayky23](https://github.com/Mayky23)).

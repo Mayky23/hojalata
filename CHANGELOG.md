@@ -1,0 +1,16 @@
+# Changelog
+
+Todos los cambios notables de este proyecto se documentan en este archivo.
+
+El formato sigue [Keep a Changelog](https://keepachangelog.com/es-ES/1.1.0/)
+y el proyecto adopta [Versionado Semántico](https://semver.org/lang/es/).
+
+## [1.0.0] - 2026-12-25
+
+### Añadido
+- Web de presentacion del juego Hojalata (castellano e ingles).
+- Paginas de privacidad y terminos.
+- Capturas, cabeceras e imagenes del juego.
+- Licencia MIT para el codigo (la fuente conserva su licencia OFL).
+
+[1.0.0]: https://github.com/Mayky23/hojalata/releases/tag/v1.0.0

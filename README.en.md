@@ -90,3 +90,9 @@ A bug, an idea, or want to try it? Write to **[maykygames.hojalata@gmail.com](ma
   <sub>© 2026 Mayky Games. All rights reserved: the art, the texts and the name can't be reused without permission.<br>
   The typefaces are Saira Stencil One and Saira Semi Condensed, under the <a href="LICENCIA-OFL.txt">OFL license</a>.</sub>
 </p>
+
+---
+
+## License
+
+The **code** in this repository is released under the [MIT](LICENSE) license. The bundled **font** keeps its original [SIL Open Font License (OFL)](LICENCIA-OFL.txt). © 2026 Miguel Ángel Roldán de Haro ([Mayky23](https://github.com/Mayky23)).
