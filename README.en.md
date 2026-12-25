@@ -95,4 +95,6 @@ A bug, an idea, or want to try it? Write to **[maykygames.hojalata@gmail.com](ma
 
 ## License
 
-The **code** in this repository is released under the [MIT](LICENSE) license. The bundled **font** keeps its original [SIL Open Font License (OFL)](LICENCIA-OFL.txt). © 2026 Miguel Ángel Roldán de Haro ([Mayky23](https://github.com/Mayky23)).
+- **Website code** (HTML, CSS and JavaScript): [MIT](LICENSE) license.
+- **Art, texts, characters and name**: © 2026 Mayky Games, all rights reserved. The MIT license does not cover them.
+- **Typefaces**: [SIL Open Font License](LICENCIA-OFL.txt).

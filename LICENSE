@@ -1,3 +1,24 @@
+ALCANCE DE ESTA LICENCIA / SCOPE OF THIS LICENSE
+
+La licencia MIT que aparece mas abajo se aplica SOLO al codigo de la web
+(archivos .html, .css y .js, sin contar los textos que contienen).
+
+No se aplica a:
+  - Los dibujos, capturas, animaciones, iconos y demas imagenes.
+  - Los textos, la historia y los personajes.
+  - El nombre "Hojalata" y la marca "Mayky Games".
+    (c) 2026 Mayky Games. Todos los derechos reservados.
+  - Las tipografias de la carpeta letra/, que conservan su licencia
+    SIL Open Font License 1.1 (ver LICENCIA-OFL.txt).
+
+The MIT license below applies ONLY to the website code (.html, .css and .js
+files, excluding the texts they contain). It does not cover the artwork,
+screenshots, animations, icons, texts, story, characters, the name "Hojalata"
+or the "Mayky Games" brand: (c) 2026 Mayky Games. All rights reserved.
+The fonts in letra/ remain under the SIL Open Font License 1.1.
+
+------------------------------------------------------------------------------
+
 MIT License
 
 Copyright (c) 2026 Miguel Ángel Roldán de Haro (Mayky23)

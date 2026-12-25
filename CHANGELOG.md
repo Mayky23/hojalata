@@ -5,6 +5,11 @@ Todos los cambios notables de este proyecto se documentan en este archivo.
 El formato sigue [Keep a Changelog](https://keepachangelog.com/es-ES/1.1.0/)
 y el proyecto adopta [Versionado Semántico](https://semver.org/lang/es/).
 
+## [1.0.1] - 2026-12-25
+
+### Corregido
+- La licencia MIT cubre solo el código de la web. Los dibujos, los textos, los personajes y el nombre siguen con todos los derechos reservados, como ya indicaba el README.
+
 ## [1.0.0] - 2026-12-25
 
 ### Añadido
@@ -13,4 +18,5 @@ y el proyecto adopta [Versionado Semántico](https://semver.org/lang/es/).
 - Capturas, cabeceras e imagenes del juego.
 - Licencia MIT para el codigo (la fuente conserva su licencia OFL).
 
+[1.0.1]: https://github.com/Mayky23/hojalata/releases/tag/v1.0.1
 [1.0.0]: https://github.com/Mayky23/hojalata/releases/tag/v1.0.0

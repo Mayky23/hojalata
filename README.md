@@ -104,4 +104,6 @@ En la web se puede dibujar una ruta y ver a Tosti sembrar y a Moka recoger.
 
 ## Licencia
 
-El **código** de este repositorio se distribuye bajo licencia [MIT](LICENSE). La **fuente tipográfica** incluida conserva su licencia original [SIL Open Font License (OFL)](LICENCIA-OFL.txt). © 2026 Miguel Ángel Roldán de Haro ([Mayky23](https://github.com/Mayky23)).
+- **Código de la web** (HTML, CSS y JavaScript): licencia [MIT](LICENSE).
+- **Dibujos, textos, personajes y nombre**: © 2026 Mayky Games, todos los derechos reservados. La licencia MIT no los cubre.
+- **Tipografías**: [SIL Open Font License](LICENCIA-OFL.txt).
