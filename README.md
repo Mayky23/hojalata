@@ -48,18 +48,18 @@ Diez robots, un oficio cada uno y tres formas por robot.
 
 <table>
   <tr>
-    <td align="center" width="20%"><img src="readme/tosti.png" width="96" height="96" alt="Tosti, tostadora"><br><b>Tosti</b><br><i>Tostadora</i><br>Siembra. Acaba lanzando semillas con catapulta.</td>
-    <td align="center" width="20%"><img src="readme/moka.png" width="96" height="96" alt="Moka, cafetera"><br><b>Moka</b><br><i>Cafetera</i><br>Recoge lo maduro. De mayor, locomotora.</td>
-    <td align="center" width="20%"><img src="readme/goteras.png" width="96" height="96" alt="Goteras, tetera"><br><b>Goteras</b><br><i>Tetera</i><br>Riega. Termina siendo una nube de lluvia.</td>
-    <td align="center" width="20%"><img src="readme/bombi.png" width="96" height="96" alt="Bombi, bombona"><br><b>Bombi</b><br><i>Bombona</i><br>Abona. Sueña con ser dragón, y lo consigue.</td>
-    <td align="center" width="20%"><img src="readme/aspavientos.png" width="96" height="96" alt="Aspavientos, dron"><br><b>Aspavientos</b><br><i>Dron</i><br>Echa a los escarabajos.</td>
+    <td align="center" valign="top" width="20%"><img src="readme/tosti.png" width="96" height="96" alt="Tosti, tostadora"><br><b>Tosti</b><br><i>Tostadora</i><br>Siembra. Acaba lanzando semillas con catapulta.</td>
+    <td align="center" valign="top" width="20%"><img src="readme/moka.png" width="96" height="96" alt="Moka, cafetera"><br><b>Moka</b><br><i>Cafetera</i><br>Recoge lo maduro. De mayor, locomotora.</td>
+    <td align="center" valign="top" width="20%"><img src="readme/goteras.png" width="96" height="96" alt="Goteras, tetera"><br><b>Goteras</b><br><i>Tetera</i><br>Riega. Termina siendo una nube de lluvia.</td>
+    <td align="center" valign="top" width="20%"><img src="readme/bombi.png" width="96" height="96" alt="Bombi, bombona"><br><b>Bombi</b><br><i>Bombona</i><br>Abona. Sueña con ser dragón, y lo consigue.</td>
+    <td align="center" valign="top" width="20%"><img src="readme/aspavientos.png" width="96" height="96" alt="Aspavientos, dron"><br><b>Aspavientos</b><br><i>Dron</i><br>Echa a los escarabajos.</td>
   </tr>
   <tr>
-    <td align="center" width="20%"><img src="readme/casete.png" width="96" height="96" alt="Casete, radiocasete"><br><b>Casete</b><br><i>Radiocasete</i><br>Pone música, y todos van más rápido.</td>
-    <td align="center" width="20%"><img src="readme/zas.png" width="96" height="96" alt="Zas, batidora"><br><b>Zas</b><br><i>Batidora</i><br>Ara la tierra dura. ¿Ya? ¿Ya?</td>
-    <td align="center" width="20%"><img src="readme/trompa.png" width="96" height="96" alt="Trompa, aspiradora"><br><b>Trompa</b><br><i>Aspiradora</i><br>Se traga las malas hierbas.</td>
-    <td align="center" width="20%"><img src="readme/bob.png" width="96" height="96" alt="Bob, cíborg de paja"><br><b>Bob</b><br><i>Cíborg de paja</i><br>Espanta a los cuervos.</td>
-    <td align="center" width="20%"><img src="readme/nevi.png" width="96" height="96" alt="Nevi, nevera"><br><b>Nevi</b><br><i>Nevera</i><br>Guarda la cosecha y ahorra viajes.</td>
+    <td align="center" valign="top" width="20%"><img src="readme/casete.png" width="96" height="96" alt="Casete, radiocasete"><br><b>Casete</b><br><i>Radiocasete</i><br>Pone música, y todos van más rápido.</td>
+    <td align="center" valign="top" width="20%"><img src="readme/zas.png" width="96" height="96" alt="Zas, batidora"><br><b>Zas</b><br><i>Batidora</i><br>Ara la tierra dura. ¿Ya? ¿Ya?</td>
+    <td align="center" valign="top" width="20%"><img src="readme/trompa.png" width="96" height="96" alt="Trompa, aspiradora"><br><b>Trompa</b><br><i>Aspiradora</i><br>Se traga las malas hierbas.</td>
+    <td align="center" valign="top" width="20%"><img src="readme/bob.png" width="96" height="96" alt="Bob, cíborg de paja"><br><b>Bob</b><br><i>Cíborg de paja</i><br>Espanta a los cuervos.</td>
+    <td align="center" valign="top" width="20%"><img src="readme/nevi.png" width="96" height="96" alt="Nevi, nevera"><br><b>Nevi</b><br><i>Nevera</i><br>Guarda la cosecha y ahorra viajes.</td>
   </tr>
 </table>
 
