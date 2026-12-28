@@ -68,10 +68,11 @@ Ten robots, one job each and three forms per robot.
 ## A look at it
 
 <p align="center">
-  <img src="en/captura-1.jpg" width="23%" alt="Drawing a robot's route">
-  <img src="en/captura-2.jpg" width="23%" alt="The field at work">
-  <img src="en/captura-3.jpg" width="23%" alt="The ten robots and their three forms">
-  <img src="en/captura-7.jpg" width="23%" alt="The Endless Road">
+  <img src="en/captura-1.jpg" width="19%" alt="Drawing a robot's route">
+  <img src="en/captura-2.jpg" width="19%" alt="The field at work">
+  <img src="en/captura-4.jpg" width="19%" alt="Six of the places the van goes through">
+  <img src="en/captura-3.jpg" width="19%" alt="The ten robots and their three forms">
+  <img src="en/captura-7.jpg" width="19%" alt="The Endless Road">
 </p>
 
 ## What's in this repository

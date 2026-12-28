@@ -5,6 +5,15 @@ Todos los cambios notables de este proyecto se documentan en este archivo.
 El formato sigue [Keep a Changelog](https://keepachangelog.com/es-ES/1.1.0/)
 y el proyecto adopta [Versionado Semántico](https://semver.org/lang/es/).
 
+## [Sin publicar]
+
+### Añadido
+- Captura con seis de los lugares del juego en la galería de la web y en los README.
+
+### Cambiado
+- Capturas, cabeceras y partida animada con los decorados nuevos.
+- Goteras lleva el asa detrás, como una taza.
+
 ## [1.0.1] - 2026-12-25
 
 ### Corregido

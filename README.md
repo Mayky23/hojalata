@@ -68,10 +68,11 @@ Diez robots, un oficio cada uno y tres formas por robot.
 ## Un vistazo
 
 <p align="center">
-  <img src="captura-1.jpg" width="23%" alt="Dibujando la ruta de un robot">
-  <img src="captura-2.jpg" width="23%" alt="El huerto en marcha">
-  <img src="captura-3.jpg" width="23%" alt="Los diez robots y sus tres formas">
-  <img src="captura-7.jpg" width="23%" alt="La Carretera sin fin">
+  <img src="captura-1.jpg" width="19%" alt="Dibujando la ruta de un robot">
+  <img src="captura-2.jpg" width="19%" alt="El huerto en marcha">
+  <img src="captura-4.jpg" width="19%" alt="Seis de los lugares por los que pasa la furgoneta">
+  <img src="captura-3.jpg" width="19%" alt="Los diez robots y sus tres formas">
+  <img src="captura-7.jpg" width="19%" alt="La Carretera sin fin">
 </p>
 
 ## Qué hay en este repositorio
