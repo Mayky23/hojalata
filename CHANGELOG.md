@@ -9,6 +9,7 @@ y el proyecto adopta [Versionado Semántico](https://semver.org/lang/es/).
 
 ### Añadido
 - Captura con seis de los lugares del juego en la galería de la web y en los README.
+- Sección «Y los vecinos» en la web, en castellano y en inglés: los ocho personajes, con su nombre y su oficio, saludan solos y al tocarlos.
 
 ### Cambiado
 - Capturas, cabeceras y partida animada con los decorados nuevos.

@@ -83,6 +83,14 @@ a{color:inherit;text-underline-offset:3px}
 @media(max-width:899px){.equipo ul{grid-template-columns:repeat(3,1fr)}}
 @media(max-width:599px){.equipo ul{grid-template-columns:repeat(2,1fr);gap:30px 14px}}
 
+/* los vecinos */
+.vecindario{background:var(--hueso)}
+.vecindario ul{grid-template-columns:repeat(4,1fr)}
+.vecino{display:block;width:100%;max-width:230px;margin:0 auto;padding:0;border:0;border-radius:18px;background:none;cursor:pointer;touch-action:manipulation;-webkit-tap-highlight-color:transparent}
+.vecino canvas{display:block;width:100%;aspect-ratio:200/232}
+.vecindario li p{max-width:24ch}
+@media(max-width:899px){.vecindario ul{grid-template-columns:repeat(2,1fr)}}
+
 /* capturas */
 .fotos{background:var(--verde);color:#fff;padding:clamp(48px,8vw,96px) 0}
 .fotos ul{list-style:none;display:grid;grid-template-columns:repeat(4,1fr);gap:20px;margin-top:32px}
