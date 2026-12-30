@@ -16,6 +16,7 @@ y el proyecto adopta [Versionado Semántico](https://semver.org/lang/es/).
 - Capturas, cabeceras y partida animada con los decorados nuevos.
 - Goteras lleva el asa detrás, como una taza.
 - La privacidad y los términos de uso indican que el juego está pensado para mayores de 16 años.
+- La política de privacidad explica qué pasa con los datos del correo que prepara el botón «Contar cómo voy».
 
 ## [1.0.1] - 2026-12-25
 
